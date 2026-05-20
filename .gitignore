@@ -30,6 +30,16 @@ qrc_*.cpp
 *.sln
 *.suo
 *.user
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.ipch
+*.opendb
+
+# Visual Studio build dirs (embedded demos)
+**/Debug/
+**/Release/
 
 # Logs / temp
 *.log
@@ -40,3 +50,9 @@ qrc_*.cpp
 BridgeDemo/external/opencv/**/build/
 BridgeDemo/external/ffmpeg/**/bin/
 
+# QtCreator user files
+*.user.dcdb3fe
+
+# Code-only: ignore bundled third-party SDKs / assets (keep your own source code)
+BridgeDemo/external/
+BridgeDemo/lib/
